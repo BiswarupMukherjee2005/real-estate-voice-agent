@@ -1,0 +1,5 @@
+.env
+*.xlsx
+*.csv
+!contacts_sample.csv
+__pycache__/
